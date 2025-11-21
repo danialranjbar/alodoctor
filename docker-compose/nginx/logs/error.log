@@ -1,0 +1,5 @@
+2023/07/21 11:35:28 [warn] 1#1: duplicate MIME type "text/html" in /etc/nginx/conf.d/app.conf:79
+2023/07/21 11:36:30 [warn] 1#1: duplicate MIME type "text/html" in /etc/nginx/conf.d/app.conf:79
+2023/07/22 06:14:30 [warn] 1#1: duplicate MIME type "text/html" in /etc/nginx/conf.d/app.conf:79
+2023/07/23 08:16:01 [warn] 1#1: duplicate MIME type "text/html" in /etc/nginx/conf.d/app.conf:79
+2023/07/28 09:43:15 [warn] 1#1: duplicate MIME type "text/html" in /etc/nginx/conf.d/app.conf:79

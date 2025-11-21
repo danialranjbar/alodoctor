@@ -1,0 +1,9 @@
+@font-face {
+    font-family: "IRANSansXFaNum";
+    src: url('/fonts/IRANSansWebFaNum.eot');
+    src:
+        url('/fonts/IRANSansWebFaNum.eot') format("embedded-opentype"),
+        url('/fonts/IRANSansWebFaNum.woff') format("woff"),
+        url('/fonts/IRANSansWebFaNum.ttf') format("truetype"),
+        url('/fonts/IRANSansWebFaNum.svg') format("svg");
+}

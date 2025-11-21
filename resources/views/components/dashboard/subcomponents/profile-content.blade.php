@@ -1,0 +1,7 @@
+<article class="my-4 text-justify">
+    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Culpa earum iure magnam odit quo repudiandae rerum sunt ut. Aliquam asperiores dicta incidunt itaque vel. Aperiam aspernatur, beatae cum debitis facilis illum nihil provident quia quo tempore voluptas voluptatem! Dolorum, iste vero. Asperiores atque eius eligendi illum itaque, laborum libero maxime minima molestias natus officiis recusandae reiciendis rem sed totam! Blanditiis, dignissimos id impedit pariatur rem rerum sapiente sit ullam veritatis vitae. Ad alias cumque ducimus, earum eius eveniet ex fugit harum id inventore ipsa ipsam ipsum iste iusto obcaecati optio pariatur quis suscipit voluptate voluptates. A alias amet aut beatae corporis culpa cum ea, fugit inventore labore, maxime non obcaecati optio pariatur porro praesentium provident sunt, suscipit velit vero! Autem culpa deleniti, dolorem dolorum ducimus ex, explicabo inventore laudantium nemo nostrum officiis pariatur porro reiciendis sed soluta ut veniam voluptatibus! A accusamus culpa fugiat labore laboriosam modi nam omnis veniam vitae. Adipisci consequuntur cumque cupiditate dolorem dolores esse, et inventore ipsum laboriosam, natus nesciunt quia reiciendis sapiente sunt temporibus veritatis.
+</article>
+<footer>
+    <button class="bg-primary-daniel btn text-white d-block" style="margin-right: auto; -webkit-border-radius: 0px;-moz-border-radius: 0px;border-radius: 0px;">ذخیره تغییرات</button>
+</footer>
+

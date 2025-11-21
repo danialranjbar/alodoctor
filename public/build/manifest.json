@@ -1,0 +1,131 @@
+{
+  "resources/owl/assets/owl.video.play.png": {
+    "file": "assets/owl.video.play-04360456.png",
+    "src": "resources/owl/assets/owl.video.play.png"
+  },
+  "resources/fas/webfonts/fa-brands-400.woff2": {
+    "file": "assets/fa-brands-400-465040d1.woff2",
+    "src": "resources/fas/webfonts/fa-brands-400.woff2"
+  },
+  "resources/fas/webfonts/fa-light-300.woff2": {
+    "file": "assets/fa-light-300-64dd5243.woff2",
+    "src": "resources/fas/webfonts/fa-light-300.woff2"
+  },
+  "resources/fas/webfonts/fa-regular-400.woff2": {
+    "file": "assets/fa-regular-400-2b7265fb.woff2",
+    "src": "resources/fas/webfonts/fa-regular-400.woff2"
+  },
+  "resources/fas/webfonts/fa-duotone-900.woff2": {
+    "file": "assets/fa-duotone-900-1ed873f1.woff2",
+    "src": "resources/fas/webfonts/fa-duotone-900.woff2"
+  },
+  "resources/fas/webfonts/fa-solid-900.woff2": {
+    "file": "assets/fa-solid-900-a4ce2350.woff2",
+    "src": "resources/fas/webfonts/fa-solid-900.woff2"
+  },
+  "resources/fas/webfonts/fa-thin-100.woff2": {
+    "file": "assets/fa-thin-100-7c8cc047.woff2",
+    "src": "resources/fas/webfonts/fa-thin-100.woff2"
+  },
+  "resources/fas/webfonts/fa-v4compatibility.woff2": {
+    "file": "assets/fa-v4compatibility-3047fb8a.woff2",
+    "src": "resources/fas/webfonts/fa-v4compatibility.woff2"
+  },
+  "resources/fas/webfonts/fa-brands-400.ttf": {
+    "file": "assets/fa-brands-400-fd05e2bb.ttf",
+    "src": "resources/fas/webfonts/fa-brands-400.ttf"
+  },
+  "resources/fas/webfonts/fa-v4compatibility.ttf": {
+    "file": "assets/fa-v4compatibility-b5ea792e.ttf",
+    "src": "resources/fas/webfonts/fa-v4compatibility.ttf"
+  },
+  "resources/fas/webfonts/fa-regular-400.ttf": {
+    "file": "assets/fa-regular-400-125529a3.ttf",
+    "src": "resources/fas/webfonts/fa-regular-400.ttf"
+  },
+  "resources/fas/webfonts/fa-solid-900.ttf": {
+    "file": "assets/fa-solid-900-13da46f8.ttf",
+    "src": "resources/fas/webfonts/fa-solid-900.ttf"
+  },
+  "resources/fas/webfonts/fa-light-300.ttf": {
+    "file": "assets/fa-light-300-839dcfbc.ttf",
+    "src": "resources/fas/webfonts/fa-light-300.ttf"
+  },
+  "resources/fas/webfonts/fa-duotone-900.ttf": {
+    "file": "assets/fa-duotone-900-5c9de0fa.ttf",
+    "src": "resources/fas/webfonts/fa-duotone-900.ttf"
+  },
+  "resources/fas/webfonts/fa-thin-100.ttf": {
+    "file": "assets/fa-thin-100-ca4cb1bb.ttf",
+    "src": "resources/fas/webfonts/fa-thin-100.ttf"
+  },
+  "resources/css/fonts.css": {
+    "file": "assets/fonts-6a399682.css",
+    "src": "resources/css/fonts.css",
+    "isEntry": true
+  },
+  "resources/css/responsive.css": {
+    "file": "assets/responsive-aeb9442c.css",
+    "src": "resources/css/responsive.css",
+    "isEntry": true
+  },
+  "resources/css/Home.css": {
+    "file": "assets/Home-6022ec04.css",
+    "src": "resources/css/Home.css",
+    "isEntry": true
+  },
+  "resources/css/custom.css": {
+    "file": "assets/custom-b089255c.css",
+    "src": "resources/css/custom.css",
+    "isEntry": true
+  },
+  "resources/css/nicepage.css": {
+    "file": "assets/nicepage-46203e18.css",
+    "src": "resources/css/nicepage.css",
+    "isEntry": true
+  },
+  "resources/js/app.css": {
+    "file": "assets/app-d507f799.css",
+    "src": "resources/js/app.css"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-4ed993c7.js",
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js/jquery.js": {
+    "file": "assets/jquery-a927024d.js",
+    "src": "resources/js/jquery.js",
+    "isEntry": true
+  },
+  "resources/js/nicepage.js": {
+    "file": "assets/nicepage-7f8272b0.js",
+    "src": "resources/js/nicepage.js",
+    "isEntry": true
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-81f6961c.js",
+    "src": "resources/js/app.js",
+    "isEntry": true,
+    "css": [
+      "assets/app-d507f799.css"
+    ],
+    "assets": [
+      "assets/owl.video.play-04360456.png",
+      "assets/fa-brands-400-465040d1.woff2",
+      "assets/fa-brands-400-fd05e2bb.ttf",
+      "assets/fa-duotone-900-1ed873f1.woff2",
+      "assets/fa-duotone-900-5c9de0fa.ttf",
+      "assets/fa-light-300-64dd5243.woff2",
+      "assets/fa-light-300-839dcfbc.ttf",
+      "assets/fa-regular-400-2b7265fb.woff2",
+      "assets/fa-regular-400-125529a3.ttf",
+      "assets/fa-solid-900-a4ce2350.woff2",
+      "assets/fa-solid-900-13da46f8.ttf",
+      "assets/fa-thin-100-7c8cc047.woff2",
+      "assets/fa-thin-100-ca4cb1bb.ttf",
+      "assets/fa-v4compatibility-3047fb8a.woff2",
+      "assets/fa-v4compatibility-b5ea792e.ttf"
+    ]
+  }
+}
